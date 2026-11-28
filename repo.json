@@ -13,14 +13,14 @@
     "DalamudApiLevel": 15,
     "LoadPriority": 0,
     "RepoUrl": "https://github.com/h1arc/dalamud-plugins",
-    "TestingAssemblyVersion": "0.1.0.29",
-    "DownloadLinkTesting": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.29/Ostinato.zip",
-    "TestingChangelog": "1. If saving your settings fails, Ostinato no longer retries on a timer. It tries again at your next settings change or when the plugin unloads.\n2. Long \"used by\" lists on the Knobs tab now wrap onto more lines instead of running off the edge of the window.\n3. When the window is too narrow for the job buttons or the tab row, that row scrolls sideways on its own instead of running off the window.\n\nMinor: internal cleanup only. Every exception handler in the plugin is now listed and checked by a test, and eight are removed.",
+    "TestingAssemblyVersion": "0.1.0.30",
+    "DownloadLinkTesting": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.30/Ostinato.zip",
+    "TestingChangelog": "Test build for PR #26: API 16 migration \u2014 DO NOT MERGE until Dalamud v16 release\n\n1. Chocobo detection no longer mistakes a summoned minion for your chocobo companion; Route's companion slot now always means the chocobo.\n2. The action hooks now follow FFXIVClientStructs' maintained signatures, preparing for API 16 (no behaviour change).\n\nMinor: headless screenshot tool reads draw buffers safely.",
     "AssemblyVersion": "0.1.0.1",
     "DownloadLinkInstall": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.1/Ostinato.zip",
     "DownloadLinkUpdate": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.1/Ostinato.zip",
     "IsTestingExclusive": true,
     "TestingDalamudApiLevel": 15,
-    "LastUpdate": 1795319167
+    "LastUpdate": 1795899501
   }
 ]
