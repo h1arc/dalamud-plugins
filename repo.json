@@ -13,14 +13,14 @@
     "DalamudApiLevel": 15,
     "LoadPriority": 0,
     "RepoUrl": "https://github.com/h1arc/dalamud-plugins",
-    "TestingAssemblyVersion": "0.1.0.30",
-    "DownloadLinkTesting": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.30/Ostinato.zip",
-    "TestingChangelog": "Test build for PR #26: API 16 migration \u2014 DO NOT MERGE until Dalamud v16 release\n\n1. Chocobo detection no longer mistakes a summoned minion for your chocobo companion; Route's companion slot now always means the chocobo.\n2. The action hooks now follow FFXIVClientStructs' maintained signatures, preparing for API 16 (no behaviour change).\n\nMinor: headless screenshot tool reads draw buffers safely.",
+    "TestingAssemblyVersion": "0.1.0.31",
+    "DownloadLinkTesting": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.31/Ostinato.zip",
+    "TestingChangelog": "Test build for PR #27: Concurrency after the audit: load, wake and telemetry (M146\u2013M151, test build A)\n\n1. Loading is smoother: the plugin prepares its code and Dalamud's module list before it goes live, so the first frame after a load or reload no longer freezes for most of a second.\n2. Telemetry costs less in combat: the background writer wakes once every 8 frames instead of every frame, and a frame reads the clock once instead of twice. Deep telemetry now also times the capture, hand-off, tick, wake and UI-tick stages.\n3. A level sync seen on the frame you enter combat is applied at once, and window clicks made just before a job change no longer act on the new job.\n\nMinor: the telemetry thread sleeps when there is nothing to write; Dispose is safe to call twice; the encyclopedia format reference moved to docs/ENCYCLOPEDIA.md; thread comments corrected.",
     "AssemblyVersion": "0.1.0.1",
     "DownloadLinkInstall": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.1/Ostinato.zip",
     "DownloadLinkUpdate": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.1/Ostinato.zip",
     "IsTestingExclusive": true,
     "TestingDalamudApiLevel": 15,
-    "LastUpdate": 1795899501
+    "LastUpdate": 1796148890
   }
 ]
