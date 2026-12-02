@@ -13,14 +13,14 @@
     "DalamudApiLevel": 15,
     "LoadPriority": 0,
     "RepoUrl": "https://github.com/h1arc/dalamud-plugins",
-    "TestingAssemblyVersion": "0.1.0.31",
-    "DownloadLinkTesting": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.31/Ostinato.zip",
-    "TestingChangelog": "Test build for PR #27: Concurrency after the audit: load, wake and telemetry (M146\u2013M151, test build A)\n\n1. Loading is smoother: the plugin prepares its code and Dalamud's module list before it goes live, so the first frame after a load or reload no longer freezes for most of a second.\n2. Telemetry costs less in combat: the background writer wakes once every 8 frames instead of every frame, and a frame reads the clock once instead of twice. Deep telemetry now also times the capture, hand-off, tick, wake and UI-tick stages.\n3. A level sync seen on the frame you enter combat is applied at once, and window clicks made just before a job change no longer act on the new job.\n\nMinor: the telemetry thread sleeps when there is nothing to write; Dispose is safe to call twice; the encyclopedia format reference moved to docs/ENCYCLOPEDIA.md; thread comments corrected.",
+    "TestingAssemblyVersion": "0.1.0.32",
+    "DownloadLinkTesting": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.32/Ostinato.zip",
+    "TestingChangelog": "Test build for PR #27: Concurrency after the audit: M146\u2013M155 (test build B)\n\n1. Loading is smoother: the plugin prepares its code and Dalamud's module list before it goes live, so the first frame after a load or reload no longer freezes for most of a second.\n2. Unloading is faster and safer: an edit made just before you disable the plugin is still saved, the save happens off the main thread, and the worst-case unload wait drops from 8 s to 2 s.\n3. Telemetry costs less in combat: the background writer wakes once every 8 frames instead of every frame. Deep telemetry also times the capture, hand-off, tick, wake and UI-tick stages.\n4. The game hooks now check which thread calls them. A call from an unexpected thread is passed straight to the game and logged once, instead of touching plugin state.\n5. A level sync seen on the frame you enter combat is applied at once, and window clicks made just before a job change no longer act on the new job.\n\nMinor: if part of the plugin stops after an error, the window shows only the fault line and a pending save or deep-telemetry request is no longer lost; settings handed between threads are private copies; the telemetry thread sleeps when idle; Dispose is safe to call twice; the encyclopedia format reference moved to docs/ENCYCLOPEDIA.md; thread comments corrected.",
     "AssemblyVersion": "0.1.0.1",
     "DownloadLinkInstall": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.1/Ostinato.zip",
     "DownloadLinkUpdate": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.1/Ostinato.zip",
     "IsTestingExclusive": true,
     "TestingDalamudApiLevel": 15,
-    "LastUpdate": 1796148890
+    "LastUpdate": 1796175079
   }
 ]
