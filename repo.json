@@ -13,14 +13,14 @@
     "DalamudApiLevel": 15,
     "LoadPriority": 0,
     "RepoUrl": "https://github.com/h1arc/dalamud-plugins",
-    "TestingAssemblyVersion": "0.1.0.35",
-    "DownloadLinkTesting": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.35/Ostinato.zip",
-    "TestingChangelog": "Test build for PR #27: Concurrency after the audit: M146\u2013M172 (test build E)\n\n1. Testing builds have a new **Live tests** row at the bottom of the Status tab. It runs in-game self-checks of the hard-to-reach failure paths and writes the results to a file. Stable builds never contain it.\n2. Clearer chat replies in rare states:\n   - `/ostinato on` says so when combos are stuck on the game's own actions after a hook failure.\n   - `/ostinato`, `capture` and `deep` say \"still loading\" during the load.\n   - `deep` explains why it is refused after an engine fault.\n3. `/ostinato off full` saves any pending settings change right away.\n4. A job whose new combos fail to compile keeps its previous combos and shows the reason again when you switch back to it.\n5. A call from another thread is noted in the log only; it no longer writes a capture file.\n\nMinor: the hooks pill reads the same after every engine fault; a command typed during the unload changes nothing; a failed final settings save is not retried on the game's main thread; a failed load removes its chat command; the capture-busy line clears after a telemetry fault; the UI fault at unload is logged once; thread documentation, stress tests and debug-only thread guards.",
+    "TestingAssemblyVersion": "0.1.0.36",
+    "DownloadLinkTesting": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.36/Ostinato.zip",
+    "TestingChangelog": "1. Testing builds have a new **Live tests** row at the bottom of the Status tab. It runs in-game self-checks of the hard-to-reach failure paths and writes the results to a file. Stable builds never contain it.\n2. Clearer chat replies in rare states:\n   - `/ostinato on` says so when combos are stuck on the game's own actions after a hook failure.\n   - `/ostinato`, `capture` and `deep` say \"still loading\" during the load.\n   - `deep` explains why it is refused after an engine fault.\n3. `/ostinato off full` saves any pending settings change right away.\n4. A job whose new combos fail to compile keeps its previous combos and shows the reason again when you switch back to it.\n5. A call from another thread is noted in the log only; it no longer writes a capture file.\n\nMinor: the hooks pill reads the same after every engine fault; a command typed during the unload changes nothing; a failed final settings save is not retried on the game's main thread; a failed load removes its chat command; the capture-busy line clears after a telemetry fault; the UI fault at unload is logged once; thread documentation, stress tests and debug-only thread guards.",
     "AssemblyVersion": "0.1.0.1",
     "DownloadLinkInstall": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.1/Ostinato.zip",
     "DownloadLinkUpdate": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.1/Ostinato.zip",
     "IsTestingExclusive": true,
     "TestingDalamudApiLevel": 15,
-    "LastUpdate": 1796607429
+    "LastUpdate": 1796681204
   }
 ]
