@@ -13,15 +13,15 @@
     "DalamudApiLevel": 15,
     "LoadPriority": 0,
     "RepoUrl": "https://github.com/h1arc/dalamud-plugins",
-    "TestingAssemblyVersion": "0.1.0.39",
-    "DownloadLinkTesting": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.39/Ostinato.zip",
+    "TestingAssemblyVersion": "0.1.0.40",
+    "DownloadLinkTesting": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.40/Ostinato.zip",
     "TestingChangelog": "1. Testing builds only: typing `/ostinato on` right after one of the reload tests no longer raises an error in Dalamud's command handler.\n\nMinor: a test now guards the unload check of run-state commands; the live-test runner keeps its unload test last; documentation and comment wording.",
-    "AssemblyVersion": "0.1.0.37",
-    "DownloadLinkInstall": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.37/Ostinato.zip",
-    "DownloadLinkUpdate": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.37/Ostinato.zip",
+    "AssemblyVersion": "0.1.0.40",
+    "DownloadLinkInstall": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.40/Ostinato.zip",
+    "DownloadLinkUpdate": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.40/Ostinato.zip",
     "IsTestingExclusive": false,
     "TestingDalamudApiLevel": 15,
-    "LastUpdate": 1796689232,
-    "Changelog": "1. Testing builds have a new **Live tests** row at the bottom of the Status tab. It runs in-game self-checks of the hard-to-reach failure paths and writes the results to a file. Stable builds never contain it.\n2. Clearer chat replies in rare states:\n   - `/ostinato on` says so when combos are stuck on the game's own actions after a hook failure.\n   - `/ostinato`, `capture` and `deep` say \"still loading\" during the load.\n   - `deep` explains why it is refused after an engine fault.\n3. `/ostinato off full` saves any pending settings change right away.\n4. A job whose new combos fail to compile keeps its previous combos and shows the reason again when you switch back to it.\n5. A call from another thread is noted in the log only; it no longer writes a capture file.\n\nMinor: the hooks pill reads the same after every engine fault; a command typed during the unload changes nothing; a failed final settings save is not retried on the game's main thread; a failed load removes its chat command; the capture-busy line clears after a telemetry fault; the UI fault at unload is logged once; thread documentation, stress tests and debug-only thread guards."
+    "LastUpdate": 1796689311,
+    "Changelog": "1. Testing builds only: typing `/ostinato on` right after one of the reload tests no longer raises an error in Dalamud's command handler.\n\nMinor: a test now guards the unload check of run-state commands; the live-test runner keeps its unload test last; documentation and comment wording."
   }
 ]
