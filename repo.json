@@ -13,15 +13,15 @@
     "DalamudApiLevel": 15,
     "LoadPriority": 0,
     "RepoUrl": "https://github.com/h1arc/dalamud-plugins",
-    "TestingAssemblyVersion": "0.1.0.40",
-    "DownloadLinkTesting": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.40/Ostinato.zip",
-    "TestingChangelog": "1. Testing builds only: typing `/ostinato on` right after one of the reload tests no longer raises an error in Dalamud's command handler.\n\nMinor: a test now guards the unload check of run-state commands; the live-test runner keeps its unload test last; documentation and comment wording.",
+    "TestingAssemblyVersion": "0.1.0.41",
+    "DownloadLinkTesting": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.41/Ostinato.zip",
+    "TestingChangelog": "Test build for PR #29: Measure framework and action callback latency in testing builds\n\nTesting builds now measure Ostinato's full framework update, adjustment queries, action dispatch and snapshot age while deep telemetry is enabled. Use `/ostinato deep on` before combat and `/ostinato deep off` after combat. Keep the matching rolling telemetry log for analysis.",
     "AssemblyVersion": "0.1.0.40",
     "DownloadLinkInstall": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.40/Ostinato.zip",
     "DownloadLinkUpdate": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.40/Ostinato.zip",
     "IsTestingExclusive": false,
     "TestingDalamudApiLevel": 15,
-    "LastUpdate": 1796689311,
+    "LastUpdate": 1797042421,
     "Changelog": "1. Testing builds only: typing `/ostinato on` right after one of the reload tests no longer raises an error in Dalamud's command handler.\n\nMinor: a test now guards the unload check of run-state commands; the live-test runner keeps its unload test last; documentation and comment wording."
   }
 ]
