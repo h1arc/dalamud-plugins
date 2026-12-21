@@ -1,8 +1,8 @@
 [
   {
     "RepoUrl": "https://github.com/h1arc/dalamud-plugins",
-    "TestingAssemblyVersion": "0.1.0.60",
-    "DownloadLinkTesting": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.60/Ostinato.zip",
+    "TestingAssemblyVersion": "0.1.0.61",
+    "DownloadLinkTesting": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.61/Ostinato.zip",
     "TestingChangelog": "Test build for PR #37: Simplify Config, Route and Knobs and show Bard actions at the current level\n\n1. Open Config for Status, Timeline settings, diagnostics and recording. Last captures shows the five newest files and lets you open the telemetry folder. Reset actions now ask for confirmation.\n2. Knobs cards fit side by side in wide windows and stack in narrow ones. Default appears beside a changed value without shifting the controls. Scroll a long Used by list or select Show all.\n3. Route opens with categories expanded and actions indented. Select an action to edit its target order.\n4. Bard now shows the name and icon available at your level. Minuet and Paean use one word per line. Summoner keeps its phase branches.\n\nTimeline now has two display switches for names and sub-labels. Knob titles use (ST) and (AoE) for combo-specific settings, and heal target tolerance shows a percentage.",
     "AssemblyVersion": "0.1.0.59",
     "DownloadLinkInstall": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.59/Ostinato.zip",
