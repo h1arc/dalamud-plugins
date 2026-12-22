@@ -1,9 +1,9 @@
 [
   {
     "RepoUrl": "https://github.com/h1arc/dalamud-plugins",
-    "TestingAssemblyVersion": "0.1.0.68",
-    "DownloadLinkTesting": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.68/Ostinato.zip",
-    "TestingChangelog": "Test build for PR #38: Test Bard burst pooling and measure three-buff overlap\n\nBard level 90+ can try automatic burst timing in BRD \u2192 Knobs \u2192 Two-minute burst. Both saves Apex Arrow for a nearby three-buff window and releases the wait at full Soul Voice. Usual waits stays the default. Striking dummies now count as bosses, so their HP resets no longer block DoT refreshes.\n\nTesting only, under Config \u2192 Live tests, turbo can repeat your combo in combat while held or for 5 or 6 minutes after the first press. Select a dummy and press your combo to begin. Press Esc or Stop turbo to stop early. Deep recording is separate.",
+    "TestingAssemblyVersion": "0.1.0.69",
+    "DownloadLinkTesting": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.69/Ostinato.zip",
+    "TestingChangelog": "Test build for PR #38: Test Bard burst pooling and measure three-buff overlap\n\nBard level 90+ can try automatic burst timing in BRD \u2192 Knobs \u2192 Two-minute burst. Both saves Apex Arrow for a nearby three-buff window and releases the wait at full Soul Voice. Usual waits stays the default. Striking dummies now count as bosses, so their HP resets no longer block DoT refreshes.\n\nTesting builds now offer one seven-minute keyboard or controller repeat in Config \u2192 Live tests. Select a dummy, arm turbo and press your combo once. Esc or Stop turbo ends the repeat early. Start and save deep recording separately.",
     "AssemblyVersion": "0.1.0.65",
     "DownloadLinkInstall": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.65/Ostinato.zip",
     "DownloadLinkUpdate": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.65/Ostinato.zip",
