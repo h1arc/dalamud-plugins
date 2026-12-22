@@ -1,9 +1,9 @@
 [
   {
     "RepoUrl": "https://github.com/h1arc/dalamud-plugins",
-    "TestingAssemblyVersion": "0.1.0.66",
-    "DownloadLinkTesting": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.66/Ostinato.zip",
-    "TestingChangelog": "Test build for PR #38: Test Bard burst pooling and measure three-buff overlap\n\nBard can now test two-minute burst timing at level 90 and above. Open BRD \u2192 Knobs \u2192 Two-minute burst to hold attacks, delay the first buff when a later buff would miss its weave, or try both. The default option, Usual waits, preserves your current behavior and separate wait settings.",
+    "TestingAssemblyVersion": "0.1.0.67",
+    "DownloadLinkTesting": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.67/Ostinato.zip",
+    "TestingChangelog": "Test build for PR #38: Test Bard burst pooling and measure three-buff overlap\n\nAt level 90+, Bard can now time burst buffs and attacks from their cooldowns and upcoming weaves. Choose BRD \u2192 Knobs \u2192 Two-minute burst \u2192 Both to try automatic timing without the 5 s and 10 s waits. Hold attacks and Delay buffs let you test each part separately. Usual waits stays the default and preserves your settings.",
     "AssemblyVersion": "0.1.0.65",
     "DownloadLinkInstall": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.65/Ostinato.zip",
     "DownloadLinkUpdate": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.65/Ostinato.zip",
