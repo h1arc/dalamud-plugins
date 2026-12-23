@@ -1,9 +1,9 @@
 [
   {
     "RepoUrl": "https://github.com/h1arc/dalamud-plugins",
-    "TestingAssemblyVersion": "0.1.0.74",
-    "DownloadLinkTesting": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.74/Ostinato.zip",
-    "TestingChangelog": "Test build for PR #39: Simplify Bard burst timing and organize Config by build\n\n1. Bard automatically times attacks and buffs together from level 90 when available. The two-minute burst selector is gone. The Raging Strikes waits still apply when timing is manual.\n2. Deep telemetry puts recording, manual capture and Open folder together. Last captures and Editor capacity now appear only in Testing.\n3. Testing separates Rotation tests from In-game logic tests. Standard and reload tests are always visible, with Editor capacity just below them.",
+    "TestingAssemblyVersion": "0.1.0.75",
+    "DownloadLinkTesting": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.75/Ostinato.zip",
+    "TestingChangelog": "Test build for PR #39: Simplify Bard burst timing and organize Config by build\n\n1. Bard automatically times attacks and buffs together from level 90 when available. The two-minute burst selector is gone. The Raging Strikes waits still apply when timing is manual.\n2. Deep telemetry puts recording, manual capture and Open folder together. Last captures and Editor capacity now appear only in Testing.\n3. Testing separates Rotation tests from In-game logic tests. Standard and reload tests are always visible, with Editor capacity just below them.\n4. Config starts at Status. Headings and tables line up with the cards, and long diagnostics wrap to fit.",
     "AssemblyVersion": "0.1.0.73",
     "DownloadLinkInstall": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.73/Ostinato.zip",
     "DownloadLinkUpdate": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.73/Ostinato.zip",
