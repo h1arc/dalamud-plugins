@@ -1,9 +1,9 @@
 [
   {
     "RepoUrl": "https://github.com/h1arc/dalamud-plugins",
-    "TestingAssemblyVersion": "0.1.0.71",
-    "DownloadLinkTesting": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.71/Ostinato.zip",
-    "TestingChangelog": "Test build for PR #38: Align Bard burst actions and share job eligibility checks\n\n1. Bard at level 90 and above can line up Raging Strikes, Battle Voice and Radiant Finale in BRD \u2192 Knobs \u2192 Two-minute burst. Choose Hold attacks, Delay buffs or Both. Usual waits stays the default and keeps your saved settings.\n2. Both can save Apex Arrow for the next burst and clears the wait at full Soul Voice. It can also save Blast Arrow when the proc has enough time left for higher-priority actions and your single-target DoT refresh.\n\nStriking dummies now count as bosses, so a dummy's HP reset no longer blocks a DoT refresh. The rule inspector shows shared requirements individually.",
+    "TestingAssemblyVersion": "0.1.0.72",
+    "DownloadLinkTesting": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.72/Ostinato.zip",
+    "TestingChangelog": "1. Bard at level 90 and above can line up Raging Strikes, Battle Voice and Radiant Finale in BRD \u2192 Knobs \u2192 Two-minute burst. Choose Hold attacks, Delay buffs or Both. Usual waits stays the default and keeps your saved settings.\n2. Both can save Apex Arrow for the next burst and clears the wait at full Soul Voice. It can also save Blast Arrow when the proc has enough time left for higher-priority actions and your single-target DoT refresh.\n\nStriking dummies now count as bosses, so a dummy's HP reset no longer blocks a DoT refresh. The rule inspector shows shared requirements individually.",
     "AssemblyVersion": "0.1.0.65",
     "DownloadLinkInstall": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.65/Ostinato.zip",
     "DownloadLinkUpdate": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.65/Ostinato.zip",
