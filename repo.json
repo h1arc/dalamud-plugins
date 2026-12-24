@@ -1,9 +1,9 @@
 [
   {
     "RepoUrl": "https://github.com/h1arc/dalamud-plugins",
-    "TestingAssemblyVersion": "0.1.0.79",
-    "DownloadLinkTesting": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.79/Ostinato.zip",
-    "TestingChangelog": "Test build for PR #40: Standardize combo conditions and simplify Config rows\n\n1. Shared action requirements now have a single definition across buttons. Your button order, toggles and timing settings stay independent.",
+    "TestingAssemblyVersion": "0.1.0.80",
+    "DownloadLinkTesting": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.80/Ostinato.zip",
+    "TestingChangelog": "Test build for PR #40: Standardize combo conditions and simplify Config rows\n\n1. Shared action requirements now have a single definition across buttons. Your button order, toggles and timing settings stay independent.\n2. Testing only \u2014 manual actions leave turbo running. Press Esc or select Stop turbo to cancel. Hotbar 1 now checks which page is selected, and the panel explains how to retry if a combo cannot start.",
     "AssemblyVersion": "0.1.0.78",
     "DownloadLinkInstall": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.78/Ostinato.zip",
     "DownloadLinkUpdate": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.78/Ostinato.zip",
