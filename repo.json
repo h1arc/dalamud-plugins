@@ -1,9 +1,9 @@
 [
   {
     "RepoUrl": "https://github.com/h1arc/dalamud-plugins",
-    "TestingAssemblyVersion": "0.1.0.82",
-    "DownloadLinkTesting": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.82/Ostinato.zip",
-    "TestingChangelog": "1. Shared action requirements now have a single definition across buttons. Your button order, toggles and timing settings stay independent.\n2. Testing builds only \u2014 Combo repeat requires a striking dummy outside duties. Manual actions leave it running. Press Esc or select Stop turbo to cancel. Hotbar 1 now checks the selected page when a pet is present.",
+    "TestingAssemblyVersion": "0.1.0.83",
+    "DownloadLinkTesting": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.83/Ostinato.zip",
+    "TestingChangelog": "Test build for PR #41: Apply Ostinato\u2019s code style and restore benchmark checks\n\n1. Simplified how Ostinato compiles job rules, records runs and handles UI edits. Job data and saved settings formats are unchanged.\n\nUpdated contributor guidance and repaired optional benchmark checks.",
     "AssemblyVersion": "0.1.0.82",
     "DownloadLinkInstall": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.82/Ostinato.zip",
     "DownloadLinkUpdate": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.82/Ostinato.zip",
