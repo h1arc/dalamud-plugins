@@ -1,9 +1,9 @@
 [
   {
     "RepoUrl": "https://github.com/h1arc/dalamud-plugins",
-    "TestingAssemblyVersion": "0.1.0.85",
-    "DownloadLinkTesting": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.85/Ostinato.zip",
-    "TestingChangelog": "1. Simplified how Ostinato compiles job rules, records runs and handles UI edits. Job data and saved settings formats are unchanged.\n\nUpdated contributor guidance and repaired optional benchmark checks.",
+    "TestingAssemblyVersion": "0.1.0.86",
+    "DownloadLinkTesting": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.86/Ostinato.zip",
+    "TestingChangelog": "Test build for PR #42: Fix capture counts and compiler diagnostics, and remove unused code\n\n1. Status now counts captures that finished writing successfully. Recording and cleanup also handle file numbers beyond 999,999.\n2. Errors in custom rules point to the correct source, including after you edit a previously valid alias.\n\nAlso improved replay error messages and reduced memory allocations when compiling job rules.",
     "AssemblyVersion": "0.1.0.85",
     "DownloadLinkInstall": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.85/Ostinato.zip",
     "DownloadLinkUpdate": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.85/Ostinato.zip",
