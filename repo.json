@@ -1,9 +1,9 @@
 [
   {
     "RepoUrl": "https://github.com/h1arc/dalamud-plugins",
-    "TestingAssemblyVersion": "0.1.0.87",
-    "DownloadLinkTesting": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.87/Ostinato.zip",
-    "TestingChangelog": "Test build for PR #42: Fix capture counts and diagnostics, clean up code and align Bard bursts\n\n1. Status now counts captures that finished writing successfully. Recording and cleanup also handle file numbers beyond 999,999.\n2. Errors in custom rules point to the correct source, including after you edit a previously valid alias.\n3. From level 90, both Bard combos can use Apex Arrow at your threshold during Mage's Ballad. They save it through Army's Paeon for later bursts, even at 100 Soul Voice. The opener keeps its usual timing.\n\nAlso improved replay error messages and reduced memory allocations when compiling job rules.",
+    "TestingAssemblyVersion": "0.1.0.88",
+    "DownloadLinkTesting": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.88/Ostinato.zip",
+    "TestingChangelog": "Test build for PR #42: Fix capture counts and diagnostics, clean up code and align Bard bursts\n\n1. Status now counts captures that finished writing successfully. Recording and cleanup also handle file numbers beyond 999,999.\n2. Errors in custom rules point to the correct source, including after you edit a previously valid alias.\n3. From level 90, both Bard combos can use Apex Arrow at your threshold during Mage's Ballad. They save it through Army's Paeon for later bursts, even at 100 Soul Voice. At level 100, a queue recheck while Radiant Encore Ready is pending also keeps Apex for that burst. The opener keeps its usual timing.\n\nAlso improved replay error messages and reduced memory allocations when compiling job rules.",
     "AssemblyVersion": "0.1.0.85",
     "DownloadLinkInstall": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.85/Ostinato.zip",
     "DownloadLinkUpdate": "https://github.com/h1arc/dalamud-plugins/releases/download/ostinato-v0.1.0.85/Ostinato.zip",
